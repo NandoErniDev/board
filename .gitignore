@@ -1,0 +1,10 @@
+node_modules/
+dist/
+public/fonts/
+*.local
+.DS_Store
+.vercel
+.env
+.env.*
+!.env.example
+checkpoints/
